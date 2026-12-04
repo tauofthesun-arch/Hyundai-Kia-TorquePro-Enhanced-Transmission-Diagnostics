@@ -1,0 +1,8 @@
+"Name","ShortName","ModeAndPID","Equation","Min Value","Max Value","Units","OBD Header"
+"Hyundai TCM Engine RPM","TCM RPM","2201A0","(E*256+F)/4","0","16384","rpm","7E1"
+"Hyundai TCM Vehicle Speed","TCM Speed","2201A0","G","0","255","km/h","7E1"
+"Hyundai Relative Accelerator","TCM APP","2201A0","(I*100)/255","0","100","%","7E1"
+"Hyundai Turbine Speed","Turbine RPM","2201A0","(J*256+K)/4","0","16384","rpm","7E1"
+"Hyundai Output Shaft Speed","Output RPM","2201A0","(L*256+M)/4","0","16384","rpm","7E1"
+"Hyundai Torque Converter Slip","TCC Slip","2201A0","(Q*256+R)/4-512","-512","15872","rpm","7E1"
+"Hyundai Actual Gear Raw","Actual Gear","2201A0","V","0","255","","7E1"

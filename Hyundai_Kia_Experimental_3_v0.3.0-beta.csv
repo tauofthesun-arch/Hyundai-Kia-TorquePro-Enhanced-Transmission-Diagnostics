@@ -1,0 +1,4 @@
+"Name","ShortName","ModeAndPID","Equation","Min Value","Max Value","Units","OBD Header"
+"Hyundai Gear Selector Raw [EXPERIMENTAL]","Selector Raw","2201A0","U","0","255","","7E1"
+"Hyundai Commanded Gear Raw [EXPERIMENTAL]","Cmd Gear","2201A0","W","0","255","","7E1"
+"Hyundai Brake Pedal Raw [EXPERIMENTAL]","Brake Raw","2201A0","Y","0","255","","7E1"

@@ -1,0 +1,3 @@
+# License
+
+The adapted PID definitions and project documentation are licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Full legal terms: https://creativecommons.org/licenses/by-sa/4.0/legalcode . Human-readable summary: https://creativecommons.org/licenses/by-sa/4.0/ . Credit OBDb contributors and this project, link the license, indicate modifications, and apply the same license to shared adaptations. No endorsement implied. See SOURCES.md. Third-party applications and proprietary files are not distributed or licensed by this project. No warranty; see the license terms.
